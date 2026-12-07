@@ -22,7 +22,7 @@
 # There is deliberately no cuda-version dependency: nsys is self-contained, does
 # not link against the CUDA toolkit, and checks driver support itself at runtime.
 {% set name = "nsight-systems-split" %}
-{% set version = "2026.5.2.323" %}
+{% set version = "2026.5.2.448" %}
 # The directory NVIDIA creates inside the archive is the three-component version.
 {% set version_short = version.split(".")[0] + "." + version.split(".")[1] + "." + version.split(".")[2] %}
 {% set platform = "linux-x86_64" %}  # [linux64]
@@ -36,10 +36,10 @@
 # NVIDIA names the Windows collector with its own arch token: armv8, not arm64.
 {% set nsys_arch = "x64" %}  # [win64]
 {% set nsys_arch = "armv8" %}  # [win and arm64]
-{% set sha256 = "09689609f34fb4e6b1a26935605630dfb8da273d3fba11cdbd356ea1e7f0e342" %}  # [linux64]
-{% set sha256 = "0d9b91f19f59bd90f0329c54084ec728e3794da04ccd2614ab5e70c44ed64b9b" %}  # [aarch64]
-{% set sha256 = "560dfcc40a07fc6ec77e09c71a2c67aaebdc45eb286e2b0f8169ad96168c21d7" %}  # [win64]
-{% set sha256 = "ffeac5f50c5a4f6e68f225346410ba005b4e21dbca40fc25a8d012bcd32eb737" %}  # [win and arm64]
+{% set sha256 = "d221b4f499ba34c0747a3e5ea87cb2c1b5ce777b0a686f2b18e053a9331abb0b" %}  # [linux64]
+{% set sha256 = "2f26283afeab4300fc369d8170615d9630d7779dbd941585e109904c998cb501" %}  # [aarch64]
+{% set sha256 = "c1d6a06dc84b0e31e502a707a34f970970089f1c08b4ee77e9371ab3d09eff7d" %}  # [win64]
+{% set sha256 = "a94c56b3f10bf925557fe4fb9e3871f66de2777a63b48dd6beaf000cce81b50c" %}  # [win and arm64]
 
 package:
   name: {{ name|lower }}
